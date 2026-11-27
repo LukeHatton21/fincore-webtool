@@ -796,7 +796,7 @@ class WaccEstimator:
         for tech in technologies:
             for year in year_range:
                 # Calculate yearly WACC
-                if int(year) < 2025:
+                if int(year) < 2026:
                     yearly_wacc = self.calculate_cost_of_capital(year, tech, countries, concessionality=concessionality,
                                                                  currency_risk=currency_risk, merchant_risk=merchant_risk)
                 #else:
